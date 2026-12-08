@@ -1,0 +1,12 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local dataset storage
+data/
+*.npz
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
